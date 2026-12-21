@@ -129,7 +129,7 @@ $videoDestaque = !empty($videos) ? $videos[0] : null;
 
 <link rel="stylesheet" href="css/basico.css">
 
-<?php if (!empty($paypal_client_id)): ?>
+<?php if (false && !empty($paypal_client_id)): ?>
     <script src="https://www.paypal.com/sdk/js?client-id=<?= htmlspecialchars($paypal_client_id) ?>&currency=USD"></script>
 <?php endif; ?>
 
@@ -145,16 +145,16 @@ $videoDestaque = !empty($videos) ? $videos[0] : null;
 }
 
 :root {
-    --bg: #060608;
+    --bg: #050814;
     --bg2: #0c0c14;
-    --card: #121219;
+    --card: #0d1730;
     --card2: #191924;
     --text: #f5f5f8;
     --muted: #9a9aab;
     --soft: rgba(255,255,255,0.07);
     --border: rgba(255,255,255,0.10);
-    --red: #8b5cf6;
-    --red2: #a78bfa;
+    --red: #2563eb;
+    --red2: #60a5fa;
     --gold: #ffb84d;
     --orange: #ff6ec7;
     --telegram: #2AABEE;
@@ -170,9 +170,9 @@ html {
 body {
     min-height: 100vh;
     background:
-        radial-gradient(circle at 15% 5%, rgba(139,92,246,0.32), transparent 34%),
+        radial-gradient(circle at 15% 5%, rgba(37,99,235,0.32), transparent 34%),
         radial-gradient(circle at 88% 0%, rgba(255,184,77,0.16), transparent 28%),
-        linear-gradient(180deg, #060608 0%, #0a0a12 48%, #060608 100%);
+        linear-gradient(180deg, #050814 0%, #0a1226 48%, #050814 100%);
     color: var(--text);
     font-family: 'Manrope', sans-serif;
     overflow-x: hidden;
@@ -186,7 +186,7 @@ body {
     top: 0;
     left: 0;
     width: 100%;
-    background: linear-gradient(180deg, rgba(6,6,10,0.90), rgba(6,6,10,0.30));
+    background: linear-gradient(180deg, rgba(5,8,20,0.90), rgba(5,8,20,0.30));
     backdrop-filter: blur(18px);
     z-index: 999;
     border-bottom: 1px solid rgba(255,255,255,0.06);
@@ -215,11 +215,11 @@ body {
     height: 44px;
     border-radius: 15px;
     background:
-        linear-gradient(135deg, var(--red), #4c1d95),
+        linear-gradient(135deg, var(--red), #1e3a8a),
         radial-gradient(circle at 30% 20%, rgba(255,255,255,0.5), transparent 30%);
     display: grid;
     place-items: center;
-    box-shadow: 0 0 34px rgba(139,92,246,0.5);
+    box-shadow: 0 0 34px rgba(37,99,235,0.5);
 }
 
 .brand-mark i {
@@ -272,7 +272,7 @@ body {
 .nav .nav-cta {
     background: var(--red);
     color: white;
-    box-shadow: 0 10px 25px rgba(139,92,246,0.4);
+    box-shadow: 0 10px 25px rgba(37,99,235,0.4);
 }
 
 /* ─────────────────────────────
@@ -298,8 +298,8 @@ body {
     position: absolute;
     inset: 0;
     background:
-        linear-gradient(90deg, #060608 0%, rgba(6,6,8,0.96) 24%, rgba(6,6,8,0.60) 54%, rgba(6,6,8,0.92) 100%),
-        linear-gradient(180deg, transparent 0%, #060608 100%);
+        linear-gradient(90deg, #050814 0%, rgba(5,8,20,0.96) 24%, rgba(5,8,20,0.60) 54%, rgba(5,8,20,0.92) 100%),
+        linear-gradient(180deg, transparent 0%, #050814 100%);
     z-index: 2;
 }
 
@@ -308,7 +308,7 @@ body {
     position: absolute;
     inset: 0;
     background:
-        radial-gradient(circle at 78% 30%, rgba(139,92,246,0.34), transparent 28%),
+        radial-gradient(circle at 78% 30%, rgba(37,99,235,0.34), transparent 28%),
         radial-gradient(circle at 70% 20%, rgba(255,184,77,0.16), transparent 20%);
     z-index: 3;
 }
@@ -323,7 +323,7 @@ body {
     object-position: center right;
     opacity: 0.52;
     filter: saturate(1.15) contrast(1.08);
-    background: #060608;
+    background: #050814;
 }
 
 .hero-fallback {
@@ -333,7 +333,7 @@ body {
     width: 62%;
     height: 100%;
     background:
-        linear-gradient(135deg, rgba(139,92,246,0.35), rgba(255,184,77,0.10)),
+        linear-gradient(135deg, rgba(37,99,235,0.35), rgba(255,184,77,0.10)),
         radial-gradient(circle at 50% 40%, rgba(255,255,255,0.12), transparent 30%),
         #111;
 }
@@ -350,8 +350,8 @@ body {
     gap: 9px;
     padding: 8px 15px;
     border-radius: 999px;
-    background: rgba(139,92,246,0.18);
-    border: 1px solid rgba(139,92,246,0.45);
+    background: rgba(37,99,235,0.18);
+    border: 1px solid rgba(37,99,235,0.45);
     color: #fff;
     font-size: 0.76rem;
     font-weight: 900;
@@ -372,7 +372,7 @@ body {
 
 .hero-title span {
     color: var(--red);
-    text-shadow: 0 0 44px rgba(139,92,246,0.55);
+    text-shadow: 0 0 44px rgba(37,99,235,0.55);
 }
 
 .hero-desc {
@@ -409,7 +409,7 @@ body {
 .hero-btn.primary {
     background: var(--red);
     color: white;
-    box-shadow: 0 18px 40px rgba(139,92,246,0.4);
+    box-shadow: 0 18px 40px rgba(37,99,235,0.4);
 }
 
 .hero-btn.secondary {
@@ -575,7 +575,7 @@ body {
 .filter-group input:focus,
 .filter-group select:focus {
     border-color: var(--red);
-    box-shadow: 0 0 0 4px rgba(139,92,246,0.18);
+    box-shadow: 0 0 0 4px rgba(37,99,235,0.18);
 }
 
 .filter-buttons {
@@ -668,7 +668,7 @@ body {
 
 .video-card:hover {
     transform: translateY(-8px);
-    border-color: rgba(139,92,246,0.55);
+    border-color: rgba(37,99,235,0.55);
     box-shadow: 0 28px 80px rgba(0,0,0,0.72);
 }
 
@@ -706,7 +706,7 @@ body {
     display: grid;
     place-items: center;
     background:
-        radial-gradient(circle, rgba(139,92,246,0.20), transparent 38%),
+        radial-gradient(circle, rgba(37,99,235,0.20), transparent 38%),
         linear-gradient(135deg, #17171f, #0a0a0d);
 }
 
@@ -805,7 +805,7 @@ body {
 }
 
 .preview-zone:hover::after {
-    border-color: rgba(139,92,246,0.65);
+    border-color: rgba(37,99,235,0.65);
 }
 
 .quality-badge {
@@ -833,7 +833,7 @@ body {
     padding: 8px 13px;
     border-radius: 999px;
     font-weight: 900;
-    box-shadow: 0 14px 30px rgba(139,92,246,0.4);
+    box-shadow: 0 14px 30px rgba(37,99,235,0.4);
 }
 
 .duration-badge {
@@ -1137,7 +1137,7 @@ body {
 .modal-content {
     position: relative;
     width: min(980px, 96vw);
-    background: #060608;
+    background: #050814;
     border-radius: 24px;
     overflow: hidden;
     border: 1px solid rgba(255,255,255,0.16);
@@ -1188,7 +1188,7 @@ body {
 
 .paypal-modal-box {
     width: min(440px, 94vw);
-    background: #121219;
+    background: #0d1730;
     border: 1px solid rgba(255,255,255,0.14);
     border-radius: 22px;
     padding: 28px;
@@ -1225,9 +1225,9 @@ body {
     margin-top: 14px;
     padding: 12px 14px;
     border-radius: 12px;
-    background: rgba(139,92,246,0.12);
-    border: 1px solid rgba(139,92,246,0.32);
-    color: #d8b4fe;
+    background: rgba(37,99,235,0.12);
+    border: 1px solid rgba(37,99,235,0.32);
+    color: #bfdbfe;
     font-size: 0.88rem;
     text-align: center;
 }
@@ -1581,7 +1581,7 @@ $mensagem_telegram = rawurlencode(
     "👁 Views: " . number_format((int)$v['visualizacoes']) . "\n" .
     "📌 Status: Available\n\n" .
     "📝 Description:\n" . $descricaoVideo . "\n\n" .
-    "I'd like to buy this video but I need some help. Could you assist me?"
+"I'd like to buy this video. Could you send me the payment details?"
 );
 
 $telegramBase = rtrim($TELEGRAM_LINK, '/');
@@ -1672,38 +1672,40 @@ $nome_video_js    = json_encode($v['nome_video'], JSON_UNESCAPED_SLASHES | JSON_
 
 <div class="action-buttons">
     <div class="action-row">
-<button type="button" onclick='abrirPreview(<?= (int)$v["id_video"] ?>)' class="action-btn btn-preview">
-    <i class="fas fa-play"></i> Preview
-</button>
+        <button type="button" onclick='abrirPreview(<?= (int)$v["id_video"] ?>)' class="action-btn btn-preview">
+            <i class="fas fa-play"></i> Preview
+        </button>
 
-<button
-    type="button"
-    class="action-btn btn-buy"
-    onclick='abrirPayPal(
-        <?= (int)$v["id_video"] ?>,
-        <?= $nome_video_js ?>,
-        <?= (float)$v["preco"] ?>,
-        <?= $link_telegram_js ?>
-    )'
->
-    <i class="fab fa-paypal"></i>
-    <span class="btn-buy-text">
-        <strong>PayPal</strong>
-        <small>$<?= number_format((float)$v['preco'], 2) ?></small>
-    </span>
-</button>
-                            </div>
+        <a
+            href="<?= htmlspecialchars($link_telegram) ?>"
+            target="_blank"
+            rel="noopener"
+            class="action-btn btn-telegram"
+        >
+            <i class="fab fa-telegram"></i>
+            Buy on Telegram
+        </a>
+    </div>
 
-<a
-    href="<?= htmlspecialchars($link_telegram) ?>"
-    target="_blank"
-    rel="noopener"
-    class="action-btn btn-message"
->
-    <i class="fab fa-telegram"></i>
-    Need help? Message us
-</a>
-                        </div>
+    <?php /*
+    <button
+        type="button"
+        class="action-btn btn-buy"
+        onclick='abrirPayPal(
+            <?= (int)$v["id_video"] ?>,
+            <?= $nome_video_js ?>,
+            <?= (float)$v["preco"] ?>,
+            <?= $link_telegram_js ?>
+        )'
+    >
+        <i class="fab fa-paypal"></i>
+        <span class="btn-buy-text">
+            <strong>PayPal</strong>
+            <small>$<?= number_format((float)$v['preco'], 2) ?></small>
+        </span>
+    </button>
+    */ ?>
+</div>
                     </div>
                 </article>
             <?php endforeach; ?>
