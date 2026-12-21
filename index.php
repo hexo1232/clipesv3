@@ -118,12 +118,12 @@ $videoDestaque = !empty($videos) ? $videos[0] : null;
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>ObsidianPlay — Premium Video Experience</title>
+<title>Red Room — Private Video Experience</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 
@@ -133,7 +133,7 @@ $videoDestaque = !empty($videos) ? $videos[0] : null;
     <script src="https://www.paypal.com/sdk/js?client-id=<?= htmlspecialchars($paypal_client_id) ?>&currency=USD"></script>
 <?php endif; ?>
 
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23070610'/%3E%3Cpath d='M14 18h36L32 52 14 18Z' fill='%238b5cf6'/%3E%3Cpath d='M22 18h20L32 39 22 18Z' fill='%23ffb84d' opacity='.95'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23070610'/%3E%3Cpath d='M14 18h36L32 52 14 18Z' fill='%23dc2626'/%3E%3Cpath d='M22 18h20L32 39 22 18Z' fill='%23ffb84d' opacity='.95'/%3E%3C/svg%3E">
 
 <style>
 *,
@@ -145,16 +145,16 @@ $videoDestaque = !empty($videos) ? $videos[0] : null;
 }
 
 :root {
-    --bg: #050814;
-    --bg2: #0c0c14;
-    --card: #0d1730;
-    --card2: #191924;
+    --bg: #0a0506;
+    --bg2: #12080a;
+    --card: #170a0d;
+    --card2: #1c0d10;
     --text: #f5f5f8;
     --muted: #9a9aab;
     --soft: rgba(255,255,255,0.07);
     --border: rgba(255,255,255,0.10);
-    --red: #2563eb;
-    --red2: #60a5fa;
+    --red: #dc2626;
+    --red2: #f87171;
     --gold: #ffb84d;
     --orange: #ff6ec7;
     --telegram: #2AABEE;
@@ -170,11 +170,11 @@ html {
 body {
     min-height: 100vh;
     background:
-        radial-gradient(circle at 15% 5%, rgba(37,99,235,0.32), transparent 34%),
+        radial-gradient(circle at 15% 5%, rgba(220,38,38,0.32), transparent 34%),
         radial-gradient(circle at 88% 0%, rgba(255,184,77,0.16), transparent 28%),
-        linear-gradient(180deg, #050814 0%, #0a1226 48%, #050814 100%);
+        linear-gradient(180deg, #050814 0%, #140809 48%, #050814 100%);
     color: var(--text);
-    font-family: 'Manrope', sans-serif;
+    font-family: 'Inter', sans-serif;
     overflow-x: hidden;
 }
 
@@ -186,7 +186,7 @@ body {
     top: 0;
     left: 0;
     width: 100%;
-    background: linear-gradient(180deg, rgba(5,8,20,0.90), rgba(5,8,20,0.30));
+    background: linear-gradient(180deg, rgba(10,5,6,0.90), rgba(10,5,6,0.30));
     backdrop-filter: blur(18px);
     z-index: 999;
     border-bottom: 1px solid rgba(255,255,255,0.06);
@@ -215,11 +215,11 @@ body {
     height: 44px;
     border-radius: 15px;
     background:
-        linear-gradient(135deg, var(--red), #1e3a8a),
+        linear-gradient(135deg, var(--red), #7f1d1d),
         radial-gradient(circle at 30% 20%, rgba(255,255,255,0.5), transparent 30%);
     display: grid;
     place-items: center;
-    box-shadow: 0 0 34px rgba(37,99,235,0.5);
+    box-shadow: 0 0 34px rgba(220,38,38,0.5);
 }
 
 .brand-mark i {
@@ -234,7 +234,7 @@ body {
 }
 
 .brand-name strong {
-    font-family: 'Bebas Neue', sans-serif;
+    font-family: 'Playfair Display', serif;
     font-size: 1.95rem;
     letter-spacing: 1.5px;
     color: #fff;
@@ -272,7 +272,7 @@ body {
 .nav .nav-cta {
     background: var(--red);
     color: white;
-    box-shadow: 0 10px 25px rgba(37,99,235,0.4);
+    box-shadow: 0 10px 25px rgba(220,38,38,0.4);
 }
 
 /* ─────────────────────────────
@@ -298,7 +298,7 @@ body {
     position: absolute;
     inset: 0;
     background:
-        linear-gradient(90deg, #050814 0%, rgba(5,8,20,0.96) 24%, rgba(5,8,20,0.60) 54%, rgba(5,8,20,0.92) 100%),
+        linear-gradient(90deg, #050814 0%, rgba(10,5,6,0.96) 24%, rgba(10,5,6,0.60) 54%, rgba(10,5,6,0.92) 100%),
         linear-gradient(180deg, transparent 0%, #050814 100%);
     z-index: 2;
 }
@@ -308,7 +308,7 @@ body {
     position: absolute;
     inset: 0;
     background:
-        radial-gradient(circle at 78% 30%, rgba(37,99,235,0.34), transparent 28%),
+        radial-gradient(circle at 78% 30%, rgba(220,38,38,0.34), transparent 28%),
         radial-gradient(circle at 70% 20%, rgba(255,184,77,0.16), transparent 20%);
     z-index: 3;
 }
@@ -333,7 +333,7 @@ body {
     width: 62%;
     height: 100%;
     background:
-        linear-gradient(135deg, rgba(37,99,235,0.35), rgba(255,184,77,0.10)),
+        linear-gradient(135deg, rgba(220,38,38,0.35), rgba(255,184,77,0.10)),
         radial-gradient(circle at 50% 40%, rgba(255,255,255,0.12), transparent 30%),
         #111;
 }
@@ -350,8 +350,8 @@ body {
     gap: 9px;
     padding: 8px 15px;
     border-radius: 999px;
-    background: rgba(37,99,235,0.18);
-    border: 1px solid rgba(37,99,235,0.45);
+    background: rgba(220,38,38,0.18);
+    border: 1px solid rgba(220,38,38,0.45);
     color: #fff;
     font-size: 0.76rem;
     font-weight: 900;
@@ -361,9 +361,9 @@ body {
 }
 
 .hero-title {
-    font-family: 'Bebas Neue', sans-serif;
+    font-family: 'Playfair Display', serif;
     font-size: clamp(3.4rem, 9vw, 8.2rem);
-    line-height: 0.9;
+    line-height: 1.05;
     letter-spacing: 1px;
     margin-bottom: 20px;
     text-transform: uppercase;
@@ -372,7 +372,7 @@ body {
 
 .hero-title span {
     color: var(--red);
-    text-shadow: 0 0 44px rgba(37,99,235,0.55);
+    text-shadow: 0 0 44px rgba(220,38,38,0.55);
 }
 
 .hero-desc {
@@ -409,7 +409,7 @@ body {
 .hero-btn.primary {
     background: var(--red);
     color: white;
-    box-shadow: 0 18px 40px rgba(37,99,235,0.4);
+    box-shadow: 0 18px 40px rgba(220,38,38,0.4);
 }
 
 .hero-btn.secondary {
@@ -469,7 +469,7 @@ body {
     margin-top: -42px;
     position: relative;
     z-index: 10;
-    background: rgba(18,18,25,0.88);
+    background: rgba(24,10,12,0.88);
     border: 1px solid var(--border);
     border-radius: 26px;
     box-shadow: var(--shadow);
@@ -563,7 +563,7 @@ body {
     width: 100%;
     height: 48px;
     border: 1px solid rgba(255,255,255,0.12);
-    background: #0e0e15;
+    background: #150a0c;
     border-radius: 14px;
     padding: 0 14px;
     color: white;
@@ -575,7 +575,7 @@ body {
 .filter-group input:focus,
 .filter-group select:focus {
     border-color: var(--red);
-    box-shadow: 0 0 0 4px rgba(37,99,235,0.18);
+    box-shadow: 0 0 0 4px rgba(220,38,38,0.18);
 }
 
 .filter-buttons {
@@ -668,7 +668,7 @@ body {
 
 .video-card:hover {
     transform: translateY(-8px);
-    border-color: rgba(37,99,235,0.55);
+    border-color: rgba(220,38,38,0.55);
     box-shadow: 0 28px 80px rgba(0,0,0,0.72);
 }
 
@@ -706,7 +706,7 @@ body {
     display: grid;
     place-items: center;
     background:
-        radial-gradient(circle, rgba(37,99,235,0.20), transparent 38%),
+        radial-gradient(circle, rgba(220,38,38,0.20), transparent 38%),
         linear-gradient(135deg, #17171f, #0a0a0d);
 }
 
@@ -805,7 +805,7 @@ body {
 }
 
 .preview-zone:hover::after {
-    border-color: rgba(37,99,235,0.65);
+    border-color: rgba(220,38,38,0.65);
 }
 
 .quality-badge {
@@ -833,7 +833,7 @@ body {
     padding: 8px 13px;
     border-radius: 999px;
     font-weight: 900;
-    box-shadow: 0 14px 30px rgba(37,99,235,0.4);
+    box-shadow: 0 14px 30px rgba(220,38,38,0.4);
 }
 
 .duration-badge {
@@ -1037,7 +1037,7 @@ body {
     bottom: 24px;
     width: min(360px, calc(100vw - 40px));
     z-index: 1200;
-    background: rgba(16,16,22,0.92);
+    background: rgba(22,9,11,0.92);
     border: 1px solid rgba(255,255,255,0.12);
     backdrop-filter: blur(18px);
     border-radius: 20px;
@@ -1188,7 +1188,7 @@ body {
 
 .paypal-modal-box {
     width: min(440px, 94vw);
-    background: #0d1730;
+    background: #170a0d;
     border: 1px solid rgba(255,255,255,0.14);
     border-radius: 22px;
     padding: 28px;
@@ -1225,9 +1225,9 @@ body {
     margin-top: 14px;
     padding: 12px 14px;
     border-radius: 12px;
-    background: rgba(37,99,235,0.12);
-    border: 1px solid rgba(37,99,235,0.32);
-    color: #bfdbfe;
+    background: rgba(220,38,38,0.12);
+    border: 1px solid rgba(220,38,38,0.32);
+    color: #fecaca;
     font-size: 0.88rem;
     text-align: center;
 }
@@ -1355,8 +1355,8 @@ body {
                 <i class="fas fa-play"></i>
             </div>
             <div class="brand-name">
-                <strong>ObsidianPlay</strong>
-                <span>Premium Vault</span>
+                <strong>Red Room</strong>
+                <span>Private Screening</span>
             </div>
         </a>
 
@@ -1395,20 +1395,20 @@ body {
     <div class="hero-content">
         <div class="hero-kicker">
             <i class="fas fa-fire"></i>
-            Premium Video Experience
+            Private Screening Room
         </div>
 
         <h1 class="hero-title">
-            Stream the <span>Exclusive</span> Vault
+            Step into the <span>Red</span> Room
         </h1>
 
         <p class="hero-desc">
-            Discover premium videos, watch previews, filter your favorite content and request instant delivery directly through Telegram.
+Preview the latest titles, find what you're in the mood for and rent it in minutes. Pick a video, message us on Telegram and we take care of the rest.
         </p>
 
         <div class="hero-actions">
             <a href="#collection" class="hero-btn primary">
-                <i class="fas fa-play"></i> Browse Collection
+                <i class="fas fa-play"></i> See What's Playing
             </a>
 
             <a href="<?= htmlspecialchars($TELEGRAM_LINK) ?>" target="_blank" rel="noopener" class="hero-btn secondary">
@@ -1428,8 +1428,8 @@ body {
             </div>
 
             <div class="metric">
-                <strong>Fast</strong>
-                <span>Delivery process</span>
+                <strong>Minutes</strong>
+                <span>To get your video</span>
             </div>
         </div>
     </div>
@@ -1441,7 +1441,7 @@ body {
     <section class="control-panel">
         <div class="control-header">
             <div class="section-title">
-                <strong>Find your next premium video</strong>
+                <strong>What are you in the mood for?</strong>
                 <span>Search by name, category, duration or price range.</span>
             </div>
 
@@ -1545,7 +1545,7 @@ body {
     <section id="collection">
         <div class="rail-header">
             <div class="rail-title">
-                <h2>Trending Now</h2>
+                <h2>Now Showing</h2>
                 <p>Premium previews available. Send a message to complete your purchase.</p>
             </div>
 

@@ -61,14 +61,14 @@ $order_data = [
     'intent' => 'CAPTURE',
     'purchase_units' => [[
         'reference_id' => 'video_' . $id_video,
-        'description'  => 'DarkVelvetClub - ' . $nome_video,
+        'description'  => '	RedRoom - ' . $nome_video,
         'amount'       => [
             'currency_code' => 'USD',
             'value'         => $preco,
         ],
     ]],
     'application_context' => [
-        'brand_name'          => 'DarkVelvetClub',
+        'brand_name'          => '	RedRoom',
         'landing_page'        => 'NO_PREFERENCE',
         'user_action'         => 'PAY_NOW',
         'return_url'          => 'https://clipesv1.onrender.com/paypal/capture-order.php',
