@@ -1540,7 +1540,7 @@ Preview the latest titles, find what you're in the mood for and rent it in minut
             </form>
         </div>
     </section>
-
+<?php include "lista_precos.php"; ?>
     <!-- ── COLLECTION ── -->
     <section id="collection">
         <div class="rail-header">
