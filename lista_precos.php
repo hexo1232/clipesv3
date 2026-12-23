@@ -1,15 +1,4 @@
 <?php
-// lista_precos.php — lista de preços independente, incluída no index.php
-// Uso no index.php: include "lista_precos.php";  (dentro de uma tag php)
-//
-// ════════════════════════════════════════════════════════════════════════════
-//  ✏️  EDITA APENAS ESTA SECÇÃO (CONFIGURAÇÃO)
-// ════════════════════════════════════════════════════════════════════════════
-//  - A numeração dos filmes é AUTOMÁTICA e contínua entre categorias.
-//  - Para adicionar um filme: acrescenta uma linha  ['Nome do filme', preço],
-//  - Para adicionar uma categoria: copia um bloco ['nome' => ..., 'filmes' => [...]]
-//  - Para remover: apaga a linha ou o bloco.
-// ════════════════════════════════════════════════════════════════════════════
 
 $lista_config = [
     'titulo'        => 'MENU',
@@ -23,46 +12,89 @@ $lista_config = [
 
     'categorias' => [
         [
-            'nome'   => 'CATEGORY 1',
+            'nome'   => 'CATEGORY BEST SELLERS',
             'filmes' => [
-                ['Filme', 10],
-                ['Filme', 10],
-                ['Filme', 10],
+                ['CP Word', 40],
+                ['Pedomom 5 -10(CP)', 50],
+                ['Pedodad 3-11(CP)', 50],
+                ['White Teens 13-17',40],
+                ['Black Teens 13-17(CP)',40],
+                ['All CP Edition',90],
+                ['All Teens Edition',80],
+                ['Bro and Sis 5-12(CP)',40],
+                ['White Gay (CP)',40],
+                ['Snapchat Edition (CP)',40],
+                ['CP 7-14y',45],
+                ['CP 11-17y',40],
+                ['CP 0-6y',60],
+                     
+    ],
+        ],
+        [
+            'nome'   => 'CATEGORY INCEST',
+            'filmes' => [
+                ['Mom and Son (CP)', 45],
+                ['Dad and Daughter (CP)', 45],
+                ['Lizzy and Bro (CP)',40],
+                ['Ivanka and Bro (CP)',40],
+                ['Sis and Sis (CP)',45],
+                ['Mom and Daughter (CP)',45],
             ],
         ],
         [
-            'nome'   => 'CATEGORY 2',
+            'nome'   => 'CATEGORY TEENS ',
             'filmes' => [
-                ['Filme', 10],
-                ['Filme', 10],
-            ],
+                ['Emmi Seller (Teens)', 70],
+                ['Darkzadie (Teens)', 35],
+                ['Ayumi (Teens)',35],
+                ['Amelia Blonde (Teens)',35],
+                ['Desiree Garcia (Teens)',35],
+                ['Sofia Rain (Teens)',30],
+                ['Savannah (Teens)',30],
+                ['Izzy and Dog (Teens)',40],
+                ],
         ],
         [
-            'nome'   => 'CATEGORY 3',
+            'nome'   => 'CATEGORY SPECIAL EDITION ',
             'filmes' => [
-                ['Filme', 10],
-                ['Filme', 10],
-            ],
+                ['Pedomom (CP)', 40],
+                ['Teens and Dogs', 45],
+                ['English Teens',35],
+                ['Blackmail Full Edition',55],
+                ['SnapGod Full Edition',80],
+                ['Full Teens Full Edition',45],
+                ['Teens Mix CP Edition', 45],
+                ['Highschool Thots', 45],
+                ['Rape Full edition',40],
+                ['New Stuff PYT Teens',45],
+                ['Black Teens & CP',50],
+                ['Gay Full Edition',70],
+                ],
         ],
         [
-            'nome'   => 'CATEGORY 4',
+            'nome'   => 'CATEGORY LEAKS EDITION ',
             'filmes' => [
-                ['Filme', 10],
-                ['Filme', 10],
-            ],
-        ],
-        [
-            'nome'   => 'CATEGORY 5',
-            'filmes' => [
-                ['Filme', 10],
-                ['Filme', 10],
+                ['Omegle', 30],
+                ['Monkeyapp', 35],
+                ['Banana Girl', 40],
+                ['Hidden Camera', 40],
+                ['Car Hidden Camera', 35],
+                ['Rape Hidden Camera', 45],
+                               
             ],
         ],
         [
             'nome'   => 'CATEGORY 6',
             'filmes' => [
-                ['Filme', 10],
-                ['Filme', 10],
+                ['Gay content', 40],
+                ['Gay CP', 35],
+                ['Gay best vip group', 80],
+                ['CP Penetration 4-18y', 45],
+                ['CP Gay E404', 40],
+                ['Rap3 4-20y', 50],
+                ['Highschool', 45],
+                ['CP Pedo Dad', 40],
+                ['Omegle', 50],
             ],
         ],
     ],
